@@ -1,0 +1,24 @@
+1. Nombre del script ejecutado:
+01-cola.sbatch
+
+2. Comando utilizado para enviarlo a la cola:
+sbatch --parsable 01-cola.sbatch
+
+3. Identificador del trabajo:
+1 (y 2, que fue cancelado mientras estaba pendiente)
+
+4. Salida obtenida al consultar el estado del trabajo:
+JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+    2  docencia     cola      hpc PD       0:00      1 (Priority)
+    1  docencia     cola      hpc PD       0:00      1 (None)
+
+JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+    1  docencia     cola      hpc  R       0:09      1 aula01
+
+JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+(Cola vacía tras finalizar el trabajo 1)
+
+5. Contenido de la salida generada por el trabajo:
+Trabajo 1 en codespaces-068ef5
+2026-12-14T18:42:56+00:00
+2026-12-14T18:44:56+00:00
